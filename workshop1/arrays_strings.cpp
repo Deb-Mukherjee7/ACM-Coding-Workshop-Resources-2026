@@ -2,14 +2,10 @@
 using namespace std;
 
 /*
-=====================================================================
-  ARRAYS, STRINGS & TIME COMPLEXITY  -  workshop notes + solutions
-  Compile: g++ -std=c++17 -O2 arrays_strings_notes.cpp -o notes
-=====================================================================
 
   TIME COMPLEXITY QUICK GUIDE
   ---------------------------
-  Rule of thumb: a judge does ~10^8 simple operations per second.
+  Rule of thumb:  ~10^8  operations per second.
       n <= 10        -> O(n!)         brute force / permutations
       n <= 20        -> O(2^n)        bitmask / subsets
       n <= 500       -> O(n^3)
